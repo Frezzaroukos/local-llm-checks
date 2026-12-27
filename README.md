@@ -1,5 +1,7 @@
 # local-llm-checks
 
+[![ci](https://github.com/Frezzaroukos/local-llm-checks/actions/workflows/ci.yml/badge.svg)](https://github.com/Frezzaroukos/local-llm-checks/actions/workflows/ci.yml)
+
 Two small checks for a language model that you run yourself:
 
 - **quality**: 47 questions with answers that code can grade. Most are in Greek. They cover language,
